@@ -1,15 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: bash-preexec
-  visiblename: bash-preexec
-  version: 0.6.0
-  origversion: null
-  status: outdated
-  summary: Preexec and precmd functions for Bash just like Zsh
-  maintainers:
-    - eliza@elizas.website
-    - robert@rycee.net
-  licenses:
-    - MIT
 - repo: alt_p11
   srcname: bash-preexec
   binnames:
@@ -257,12 +245,36 @@
     - robert@rycee.net
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: bash-preexec
+  visiblename: bash-preexec
+  version: 0.6.0
+  origversion: null
+  status: outdated
+  summary: Preexec and precmd functions for Bash just like Zsh
+  maintainers:
+    - eliza@elizas.website
+    - robert@rycee.net
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: bash-preexec
   visiblename: bash-preexec
   version: 0.6.0
   origversion: null
   status: outdated
+  summary: Preexec and precmd functions for Bash just like Zsh
+  maintainers:
+    - eliza@elizas.website
+    - robert@rycee.net
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: bash-preexec
+  visiblename: bash-preexec
+  version: 0.7.0
+  origversion: null
+  status: newest
   summary: Preexec and precmd functions for Bash just like Zsh
   maintainers:
     - eliza@elizas.website
@@ -279,17 +291,6 @@
   maintainers:
     - eliza@elizas.website
     - robert@rycee.net
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: bash-preexec
-  binname: bash-preexec
-  visiblename: bash-preexec
-  version: 0.7.0
-  origversion: 0.7.0-1
-  status: newest
-  summary: preexec and precmd functions for Bash just like Zsh
   licenses:
     - MIT
 - repo: pkgsrc_2026_2
